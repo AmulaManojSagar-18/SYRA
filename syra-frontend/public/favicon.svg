@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Premium Red Circle -->
+  <circle cx="36" cy="32" r="26" fill="#FF0000"/>
+  
+  <!-- Stylized Fast "S" -->
+  <path d="M42 16H18L14 24H34L26 40H50L54 32H34L42 16Z" fill="black"/>
+  <path d="M30 48H10L14 40H34L30 48Z" fill="black"/>
+</svg>
